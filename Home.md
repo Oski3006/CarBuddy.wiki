@@ -1,0 +1,26 @@
+W trakcie eksploatacji samochodu należy liczyć się także z innymi kosztami - napraw, przeglądów samochodowych, ubezpieczeń OC/AC/NW i innych. Dzięki CarBuddy oprócz optymalizacji budżetu przeznaczonego na płyny napędowe do samochodu, możemy również skompletować wszelkie dane dotyczące eksploatacji naszego pojazdu. Tego typu informacje mogą być przydatne na przykład w trakcie sprzedawania samochodu - w prosty sposób możemy zaprezentować nabywcy, ile realnie wyniesie go korzystanie z danego auta. CarBuddy pozwala nam na zapisanie kosztów paliwa, ale nie tylko. Równie ważne są inne czynniki , które możemy zapisać w aplikacji. W programie możemy ponadto wygenerować raporty z wybranych okresów eksploatacji pojazdu, co może być przydatne w trakcie porównywania kosztów w sezonie letnim oraz zimowym.
+
+## **Strona główna:**
+
+ * Na stronie głównej użytkownik może zobaczyć podsumowanie swojego dziennika samochodowego, takie jak łączny dystans przejechany, zużycie paliwa, średnie zużycie paliwa i koszt podróży.
+ * Użytkownik może wybrać, czy chce wyświetlić podsumowanie za miesiąc, rok lub cały okres, w którym prowadził dziennik samochodowy.
+
+## **Dodawanie przejazdów:**
+* Użytkownik może dodać nowy przejazd do swojego dziennika samochodowego, podając informacje, takie jak data, dystans, zużycie paliwa, cena paliwa i koszt podróży.
+* Aplikacja oblicza średnie zużycie paliwa na 100 km oraz koszt przejechania 1 km.
+* Użytkownik może również dodać notatkę do przejazdu, opisując cel lub inne szczegóły.
+
+## **Wyświetlanie przejazdów:**
+* Użytkownik może przeglądać swoje dotychczasowe przejazdy, sortując je według daty, dystansu, kosztu lub zużycia paliwa.
+* Użytkownik może filtrować przejazdy według okresu czasu, od/do daty oraz według notatki.
+
+## **Statystyki:**
+* Aplikacja wyświetla statystyki dotyczące dziennika samochodowego, takie jak łączny dystans przejechany, zużycie paliwa, średnie zużycie paliwa i koszt podróży.
+* Użytkownik może wybrać okres, dla którego chce wyświetlić statystyki.
+
+## **Edycja i usuwanie przejazdów:**
+Użytkownik może edytować lub usunąć swoje przejazdy.
+
+## **Autoryzacja i autentykacja:**
+* Aplikacja umożliwia rejestrację i logowanie użytkowników.
+* Tylko zalogowani użytkownicy mogą dodawać, edytować i usuwać przejazdy oraz przeglądać swoje statystyki.
