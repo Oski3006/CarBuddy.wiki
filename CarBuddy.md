@@ -19,7 +19,7 @@ W trakcie eksploatacji samochodu należy liczyć się także z innymi kosztami -
 * Użytkownik może wybrać okres, dla którego chce wyświetlić statystyki.
 
 ## **Edycja i usuwanie przejazdów:**
-*Użytkownik może edytować lub usunąć swoje przejazdy.
+* Użytkownik może edytować lub usunąć swoje przejazdy.
 
 ## **Autoryzacja i autentykacja:**
 * Aplikacja umożliwia rejestrację i logowanie użytkowników.
