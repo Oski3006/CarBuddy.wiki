@@ -27,5 +27,5 @@ W trakcie eksploatacji samochodu należy liczyć się także z innymi kosztami -
 
 ## **Powiadomienia e-mail:**
 * Użytkownik może włączyć opcję powiadomień e-mail odnośnie kończącego się terminu przeglądu technicznego samochodu oraz kończącego się ubezpieczenia.
-* Użytkownik sam może dostosować czas przypomnienia, czy ma to nastąpić np. na początku miesiąca kończącego się ubezpieczenia/przeglądu, równy miesiąc wcześniej, 5 tygodni i tak dalej.
+* Użytkownik sam może dostosować czas przypomnienia, czy ma to nastąpić np. na początku miesiąca kończącego się ubezpieczenia/przeglądu, równy miesiąc wcześniej, 5 tygodni wcześniej i tak dalej.
 
